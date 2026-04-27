@@ -1,0 +1,55 @@
+body {
+  background: #0D0D0D;
+  color: #F5F5F5;
+  font-family: 'Georgia', serif;
+  margin: 0;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+.hero {
+  margin-top: 40px;
+  text-align: center;
+}
+
+input {
+  padding: 12px;
+  width: 80%;
+  margin-bottom: 10px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  background: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.3;
+}
+
+#errorMsg {
+  color: #888;
+  font-style: italic;
+}
+
+.hidden {
+  display: none;
+}
+
+#results {
+  margin-top: 30px;
+}
+
+.quote {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+}
